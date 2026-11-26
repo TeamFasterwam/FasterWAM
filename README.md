@@ -1,9 +1,12 @@
 # Faster-WAM
 
+> Official implementation of "Faster-WAM: Do World Action Models Need Deep Action Modules?" 
+
+- [arXiv](https://arxiv.org/abs/2608.02365)
+- [Project Page](https://teamfasterwam.github.io/Faster-WAM/)
+
 Faster-WAM is a world-model-centric world action model (WAM) for robot
-manipulation, built on [Fast-WAM](https://github.com/yuantianyuan01/FastWAM). It
-keeps the Wan2.2-TI2V-5B video backbone and replaces Fast-WAM's 30-layer action
-expert with a single-layer action expert through three design choices:
+manipulation:
 
 - **Dock of Transformers (DoT)**: Lite KV-Fusion gives the action expert a
   learned per-head mixture of the native key–value caches of all video layers.
