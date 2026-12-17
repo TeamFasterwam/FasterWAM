@@ -1,4 +1,4 @@
-# Faster-WAM
+# [ICLR 2027] Faster-WAM
 
 > Official implementation of "Faster-WAM: Do World Action Models Need Deep Action Modules?" 
 
